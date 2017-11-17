@@ -11,7 +11,7 @@ memory.max_usage_in_bytesを観察してみる
 while true; do
    echo 0 | sudo tee /sys/fs/cgroup/memory/test_control/memory.max_usage_in_bytes >/dev/null
    sleep 0.5
-   echo "$(date): $(($(cat /sys/fs/cgroup/memory/test_control/memory.max_usage_in_bytes) / 1000000 ))" # ミリ秒に直す                                                                                                             
+   echo "$(date): $(($(cat /sys/fs/cgroup/memory/test_control/memory.max_usage_in_bytes) / 1000000 ))" # メガバイトに直す                                                                                                            
 done
 ```
 #### memory_workload.sh
