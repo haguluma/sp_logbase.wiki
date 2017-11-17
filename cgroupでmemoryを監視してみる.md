@@ -1,5 +1,4 @@
 ## 各ファイル説明
-[memory-redhat](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/6/html/resource_management_guide/sec-memory)
 - memory.usage_in_bytes : 全プロセスのメモリ総使用量
 - memory.memsw.usage_in_bytes : メモリ使用量＋使用済みスワップ領域
 - memory.max_usage_in_bytes : cgroup内のプロセスによるメモリ最大使用量
@@ -76,4 +75,5 @@ done
 ```
 
 ### 参考
-[cgroup経由でシステムの利用状況を知る - CPU編](cgroup経由でシステムの利用状況を知る - CPU編)
+[cgroup経由でシステムの利用状況を知る - CPU編](http://udzura.hatenablog.jp/entry/2017/05/02/175445)
+[memory -redhat](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/6/html/resource_management_guide/sec-memory)
