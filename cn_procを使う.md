@@ -1,6 +1,7 @@
 ## ここからダウンロード  
 
 [~kees/+junk/cn_proc](http://bazaar.launchpad.net/~kees/+junk/cn_proc/annotate/head:/cn_proc.c)  
+cn_proc.hを用いたものは以下を参考 ↓  
 [https://stackoverflow.com/questions/6075013/detect-launching-of-programs-on-linux-platform/8255487#8255487](https://stackoverflow.com/questions/6075013/detect-launching-of-programs-on-linux-platform/8255487#8255487)
 
 
