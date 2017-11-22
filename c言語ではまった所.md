@@ -12,3 +12,7 @@
 ## 文字列の比較で == はアウト
 文字列を格納する変数は文字列へのポインタを返す  
 [strcmpリファレンス](http://hitorilife.com/strcmp.php)
+
+## ing -> char型変換
+キャストは上手くいかない？snpringfを使おう  
+[数値を文字列に変換する方法](http://marycore.jp/prog/c-lang/convert-number-to-string-in-c/)
