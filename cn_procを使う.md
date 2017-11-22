@@ -27,3 +27,37 @@ export LDFLAGS=$(pkg-config --libs glib-2.0)
 gcc cn_proc.c $CFLAGS $LDFLAGS -o cn_proc
 ```
 でコンパイルできるはず
+
+## その他補足
+#### /etc/ld.so.confについて
+[/etc/ld.so.confとはなんぞや](http://piyopiyocs.blog115.fc2.com/blog-entry-1053.html)  
+```
+共有ライブラリの検索パスを書いておくファイルでした。
+「/etc/ld.so.conf」の中には「共有ライブラリは、ここから探しなさい！」なパスを書きます。
+~
+注意点として「/etc/ld.so.conf」を編集しただけでは、何の意味もありません。
+コンピュータは共有ライブラリを探す際に「/etc/ld.so.conf」を参照しないからです。
+実際に共有ライブラリを探す際には「/etc/ld.so.cache」を参照します。
+
+よって、編集後の「/etc/ld.so.conf」の内容を
+「/etc/ld.so.cache」に反映する必要があります。
+
+「/etc/ld.so.conf」の内容を「/etc/ld.so.cache」に反映するコマンドは「ldconfig」です。
+オプション等を付与しないで
+
+ldconfig
+
+を実行すると、
+
+１．「/etc/ld.so.conf」の内容を元にして共有ライブラリを探す
+２．見つかった共有ライブラリの名前とファイルパスを「/etc/ld.so.cache」に書き込む
+
+の作業が行われます。
+```
+とのこと。
+
+
+## Pkgconfigについて
+環境変数PKG_CONFIG_PATHで指定したディレクトリ以下に「~.pc」ファイルを置いておくことでそのパッケージに必要なオプションを指定することが出来る
+
+
