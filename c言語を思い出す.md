@@ -16,3 +16,9 @@
 ## ing -> char型変換
 キャストは上手くいかない？snpringfを使おう  
 [数値を文字列に変換する方法](http://marycore.jp/prog/c-lang/convert-number-to-string-in-c/)
+
+## 文字列の比較 (追加)頭からn文字を比較
+[strncmp](http://hitorilife.com/strncmp.php)  
+strcmpの第三引数に比べるn文字のnを指定する感じで使えるstrncmpってのがある  
+ただnのtypeってどうなってるんだろ、デフォルトでchar ??  
+機会があったら確かめたい
