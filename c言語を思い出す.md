@@ -22,3 +22,20 @@
 strcmpの第三引数に比べるn文字のnを指定する感じで使えるstrncmpってのがある  
 ただnのtypeってどうなってるんだろ、デフォルトでchar ??  
 機会があったら確かめたい
+
+## OSの命令を実行
+[OSの命令を実行する関数](http://program-lecture.info/c_library17.html)  
+```
+#include <stdio.h>
+#include <stdlib.h>
+ 
+int main(int argc, const char * argv[])
+{
+     
+    // insert code here...
+    system("pwd");
+    system("ls -al");
+     
+    return 0;
+}
+```
