@@ -17,6 +17,7 @@ G1GCについては以下の記事が分かりやすかった
 コレを読んだ上でGCチューニングの記事を読むと分かりやすい  
 参考になったサイトをいかに上げる  
 [Java開発の性能改善！ その２ GCログの解析とHeepの設定](https://qiita.com/i_matsui/items/aabbdaa169c6ae51ecb3)  
+[ITエンジニアとして生きる](http://d.hatena.ne.jp/ogin_s57/20120709/1341836704)
 [JavaのGCに関するオプションについてまとめてみた。](https://qiita.com/YN0314/items/5e5c57d52ac1379daf6d)  
 
 ## GCログについて
@@ -26,5 +27,4 @@ G1GCについては以下の記事が分かりやすかった
 ## javaについて
 javaについてもう少しよく知りたいと思っていて、良いサイトが見つかり次第あげていきたい  
 [Java7からのjcmdのススメ](https://qiita.com/hajimeni/items/c130f20ef17ce9c056e2)
-
 
