@@ -10,7 +10,8 @@ G1GCについて調べる前に前進となるCMSについて知る必要があ�
 
 ### いざG1GC
 G1GCについては以下の記事が分かりやすかった  
-[G1 GC おさらいと #jjug_ccc で発表した話](http://cco.hatenablog.jp/entry/2015/12/01/011223)
+[G1 GC おさらいと #jjug_ccc で発表した話](http://cco.hatenablog.jp/entry/2015/12/01/011223)  
+[SparkアプリケーションのためのJavaガベージコレクションのチューニングについて](http://teppei.hateblo.jp/entry/2015/06/02/000936)  
 
 ### GCチューニングについて
 コレを読んだ上でGCチューニングの記事を読むと分かりやすい  
@@ -25,6 +26,5 @@ G1GCについては以下の記事が分かりやすかった
 ## javaについて
 javaについてもう少しよく知りたいと思っていて、良いサイトが見つかり次第あげていきたい  
 [Java7からのjcmdのススメ](https://qiita.com/hajimeni/items/c130f20ef17ce9c056e2)
-
 
 
